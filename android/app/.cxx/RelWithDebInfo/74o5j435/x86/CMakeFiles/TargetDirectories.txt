@@ -1,0 +1,2 @@
+C:/Users/hp/sql_commerc/android/app/.cxx/RelWithDebInfo/74o5j435/x86/CMakeFiles/edit_cache.dir
+C:/Users/hp/sql_commerc/android/app/.cxx/RelWithDebInfo/74o5j435/x86/CMakeFiles/rebuild_cache.dir
